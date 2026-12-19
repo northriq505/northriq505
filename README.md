@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Halo%2C+gw+norpphi+%F0%9F%91%8B;GTA+SA+%26+SA-MP+Modder;Android+Port+%26+CLEO+Developer;STB+%26+ROM+Opreker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Hi%2C+I%27m+norpphi;GTA+SA+%26+SA-MP+Modder;Android+Port+%26+CLEO+Developer;STB+%26+ROM+Tinkerer" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -14,32 +14,32 @@
 
 ---
 
-### ⚡ Tentang Gw
+### About Me
 
-* 🎮 **GTA SA & SA-MP:** Bikin script CLEO (.cs) dan Lua MoonLoader, plus port GTA SA PC ke Android lewat GTA San Androidas (ModLoader + CLEO).
-* 📱 **Android:** Porting ROM, crossplay CoopAndreas PC–Android, dan oprek aplikasi Android ringan.
-* 🖥️ **STB & Linux:** Jalanin Northriq OS, dashboard, dan [motionEye](https://github.com/northriq505/motioneye-s905x) di STB HG680P (Armbian).
+* **GTA SA & SA-MP:** I build CLEO (.cs) and Lua MoonLoader scripts, and port GTA SA PC to Android through GTA San Androidas (ModLoader + CLEO).
+* **Android:** ROM porting, CoopAndreas PC–Android crossplay, and lightweight Android app tweaks.
+* **STB & Linux:** I run Northriq OS, a dashboard, and [motionEye](https://github.com/northriq505/motioneye-s905x) on an HG680P set-top box (Armbian).
 
 ---
 
-### 🧰 Tools & Bahasa yang Dipakai
+### Tools & Languages
 
-| Kategori | Teknologi & Aplikasi |
+| Category | Technologies & Apps |
 | :--- | :--- |
 | **Modding** | ![CLEO](https://img.shields.io/badge/CLEO_.cs-1e293b?style=flat-square&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-1e293b?style=flat-square&logo=lua&logoColor=2C2D72) ![MoonLoader](https://img.shields.io/badge/MoonLoader-1e293b?style=flat-square&logoColor=white) |
 | **Android** | ![Android](https://img.shields.io/badge/Android-1e293b?style=flat-square&logo=android&logoColor=3DDC84) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1e293b?style=flat-square&logo=github-actions&logoColor=2088FF) |
-| **Sistem** | ![Linux](https://img.shields.io/badge/Linux_Armbian-1e293b?style=flat-square&logo=linux&logoColor=FCC624) ![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=3776AB) ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=F05032) |
+| **System** | ![Linux](https://img.shields.io/badge/Linux_Armbian-1e293b?style=flat-square&logo=linux&logoColor=FCC624) ![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=3776AB) ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=F05032) |
 
 ---
 
-### 🚀 Project Pilihan
+### Featured Projects
 
-* [GTA-San-Androidas](https://github.com/northriq505/GTA-San-Androidas) — GTA SA PC port ke Android, ModLoader + CLEO.
-* [motioneye-s905x](https://github.com/northriq505/motioneye-s905x) — motionEye fork buat STB HG680P (Amlogic S905X, Armbian), CCTV rumahan.
+* [GTA-San-Androidas](https://github.com/northriq505/GTA-San-Androidas) — GTA SA PC ported to Android, with ModLoader + CLEO.
+* [motioneye-s905x](https://github.com/northriq505/motioneye-s905x) — motionEye fork for the HG680P set-top box (Amlogic S905X, Armbian), home CCTV.
 
 ---
 
-### 📈 Statistik GitHub
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=northriq505&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
