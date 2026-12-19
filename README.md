@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/northriq505"><img src="https://img.shields.io/badge/GitHub-northriq505-0ea5e9?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@norpphi"><img src="https://img.shields.io/badge/TikTok-%40norpphi-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
   <a href="https://github.com/northriq505/GTA-San-Androidas"><img src="https://img.shields.io/badge/GTA_San-Androidas-22c55e?style=for-the-badge&logo=android&logoColor=white" /></a>
 </p>
 
