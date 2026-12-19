@@ -13,7 +13,7 @@
 
 * 🎮 **GTA SA & SA-MP:** Bikin script CLEO (.cs) dan Lua MoonLoader, plus port GTA SA PC ke Android lewat GTA San Androidas (ModLoader + CLEO).
 * 📱 **Android:** Porting ROM, crossplay CoopAndreas PC–Android, dan oprek aplikasi Android ringan.
-* 🖥️ **STB & Linux:** Jalanin Northriq OS, dashboard, dan motionEye di STB HG680P (Armbian).
+* 🖥️ **STB & Linux:** Jalanin Northriq OS, dashboard, dan [motionEye](https://github.com/northriq505/motioneye-s905x) di STB HG680P (Armbian).
 
 ---
 
@@ -23,13 +23,14 @@
 | :--- | :--- |
 | **Modding** | ![CLEO](https://img.shields.io/badge/CLEO_.cs-1e293b?style=flat-square&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-1e293b?style=flat-square&logo=lua&logoColor=2C2D72) ![MoonLoader](https://img.shields.io/badge/MoonLoader-1e293b?style=flat-square&logoColor=white) |
 | **Android** | ![Android](https://img.shields.io/badge/Android-1e293b?style=flat-square&logo=android&logoColor=3DDC84) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1e293b?style=flat-square&logo=github-actions&logoColor=2088FF) |
-| **Sistem** | ![Linux](https://img.shields.io/badge/Linux_Armbian-1e293b?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=F05032) |
+| **Sistem** | ![Linux](https://img.shields.io/badge/Linux_Armbian-1e293b?style=flat-square&logo=linux&logoColor=FCC624) ![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=3776AB) ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=F05032) |
 
 ---
 
 ### 🚀 Project Pilihan
 
 * [GTA-San-Androidas](https://github.com/northriq505/GTA-San-Androidas) — GTA SA PC port ke Android, ModLoader + CLEO.
+* [motioneye-s905x](https://github.com/northriq505/motioneye-s905x) — motionEye fork buat STB HG680P (Amlogic S905X, Armbian), CCTV rumahan.
 
 ---
 
