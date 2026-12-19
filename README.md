@@ -49,3 +49,9 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=northriq505&label=Visitors&color=38bdf8&style=for-the-badge" alt="Profile views" />
 </p>
+
+<p align="center">
+  <img src="niko-video.gif" alt="Niko OneShot dancing" width="360" />
+</p>
+
+<p align="center"><sub>Animasi Niko oleh Whitebrooke (TikTok) · Niko dari OneShot</sub></p>
