@@ -1,11 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Halo%2C+gw+Ariq+%F0%9F%91%8B;GTA+SA+%26+SA-MP+Modder;Android+Port+%26+CLEO+Developer;STB+%26+ROM+Opreker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Halo%2C+gw+norpphi+%F0%9F%91%8B;GTA+SA+%26+SA-MP+Modder;Android+Port+%26+CLEO+Developer;STB+%26+ROM+Opreker" alt="Typing SVG" />
 </div>
 
 <p align="center">
   <a href="https://github.com/northriq505"><img src="https://img.shields.io/badge/GitHub-northriq505-0ea5e9?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/northriq505/GTA-San-Androidas"><img src="https://img.shields.io/badge/GTA_San-Androidas-22c55e?style=for-the-badge&logo=android&logoColor=white" /></a>
-  <a href="https://github.com/northriq505/AEmulator-Plus"><img src="https://img.shields.io/badge/AEmulator-Plus_Card-f59e0b?style=for-the-badge&logo=android&logoColor=white" /></a>
 </p>
 
 ---
@@ -13,7 +12,7 @@
 ### ⚡ Tentang Gw
 
 * 🎮 **GTA SA & SA-MP:** Bikin script CLEO (.cs) dan Lua MoonLoader, plus port GTA SA PC ke Android lewat GTA San Androidas (ModLoader + CLEO).
-* 📱 **Android & Emulator:** Oprek porting ROM di AEmulator Plus, crossplay CoopAndreas PC–Android, dan build Android ringan kayak SimpMusic Lite.
+* 📱 **Android:** Porting ROM, crossplay CoopAndreas PC–Android, dan oprek aplikasi Android ringan.
 * 🖥️ **STB & Linux:** Jalanin Northriq OS, dashboard, dan motionEye di STB HG680P (Armbian).
 
 ---
@@ -31,8 +30,6 @@
 ### 🚀 Project Pilihan
 
 * [GTA-San-Androidas](https://github.com/northriq505/GTA-San-Androidas) — GTA SA PC port ke Android, ModLoader + CLEO.
-* [AEmulator-Plus](https://github.com/northriq505/AEmulator-Plus) — AEmulator Plus Card, lokasi ROM per-ROM di SD/USB.
-* [SimpMusic](https://github.com/northriq505/SimpMusic) — SimpMusic Lite, build debloat.
 
 ---
 
