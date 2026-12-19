@@ -51,7 +51,7 @@
 </p>
 
 <p align="center">
-  <img src="niko-video.gif" alt="Niko OneShot dancing" width="360" />
+  <img src="oneshot-d4dj-loop.gif" alt="OneShot characters dancing loop" width="480" />
 </p>
 
-<p align="center"><sub>Animasi Niko oleh Whitebrooke (TikTok) · Niko dari OneShot</sub></p>
+<p align="center"><sub>Animation by Avolicis · OneShot © Future Cat / Komodo</sub></p>
